@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-01",
-  "next_index": 78,
+  "last_run_date": "2026-12-02",
+  "next_index": 81,
   "published_articles": [
     {
       "index": 0,
@@ -469,6 +469,24 @@
       "slug": "review-dolphin-maytronics-40000-gallon-titanium-saltwater-chlorinator-20000-gallon-inground-78",
       "date": "2026-12-01",
       "title": "Dolphin Maytronics 40,000-Gallon Titanium Saltwater Chlorinator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 78,
+      "slug": "review-black-decker-40000-gallon-titanium-saltwater-chlorinator-20000-gallon-inground-79",
+      "date": "2026-12-02",
+      "title": "BLACK+DECKER 40,000-Gallon Titanium Saltwater Chlorinator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 79,
+      "slug": "review-aiper-40000-gallon-titanium-saltwater-chlorinator-20000-gallon-inground-80",
+      "date": "2026-12-02",
+      "title": "AIPER 40,000-Gallon Titanium Saltwater Chlorinator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 80,
+      "slug": "review-circupool-40000-gallon-titanium-saltwater-chlorinator-20000-gallon-inground-81",
+      "date": "2026-12-02",
+      "title": "CircuPool 40,000-Gallon Titanium Saltwater Chlorinator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
