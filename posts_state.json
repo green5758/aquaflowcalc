@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-05",
-  "next_index": 90,
+  "last_run_date": "2026-12-06",
+  "next_index": 93,
   "published_articles": [
     {
       "index": 0,
@@ -541,6 +541,24 @@
       "slug": "review-aquabot-40000-gallon-titanium-saltwater-chlorinator-20000-gallon-inground-90",
       "date": "2026-12-05",
       "title": "Aquabot 40,000-Gallon Titanium Saltwater Chlorinator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 90,
+      "slug": "review-hayward-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-91",
+      "date": "2026-12-06",
+      "title": "Hayward 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 91,
+      "slug": "review-pentair-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-92",
+      "date": "2026-12-06",
+      "title": "Pentair 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 92,
+      "slug": "review-dolphin-maytronics-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-93",
+      "date": "2026-12-06",
+      "title": "Dolphin Maytronics 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
