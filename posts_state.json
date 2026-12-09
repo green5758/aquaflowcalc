@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-08",
-  "next_index": 99,
+  "last_run_date": "2026-12-09",
+  "next_index": 102,
   "published_articles": [
     {
       "index": 0,
@@ -595,6 +595,24 @@
       "slug": "review-polaris-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-99",
       "date": "2026-12-08",
       "title": "Polaris 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 99,
+      "slug": "review-betta-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-100",
+      "date": "2026-12-09",
+      "title": "Betta 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 100,
+      "slug": "review-raypak-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-101",
+      "date": "2026-12-09",
+      "title": "Raypak 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 101,
+      "slug": "review-sta-rite-25000-gallon-digital-salt-chlorine-generator-20000-gallon-inground-102",
+      "date": "2026-12-09",
+      "title": "Sta-Rite 25,000-Gallon Digital Salt Chlorine Generator Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
