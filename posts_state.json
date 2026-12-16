@@ -1,6 +1,6 @@
 {
   "last_run_date": "2026-12-16",
-  "next_index": 120,
+  "next_index": 123,
   "published_articles": [
     {
       "index": 0,
@@ -721,6 +721,24 @@
       "slug": "review-aquabot-wi-fi-wall-climbing-robotic-pool-cleaner-20000-gallon-inground-120",
       "date": "2026-12-16",
       "title": "Aquabot Wi-Fi Wall-Climbing Robotic Pool Cleaner Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 120,
+      "slug": "review-hayward-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-121",
+      "date": "2026-12-16",
+      "title": "Hayward Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 121,
+      "slug": "review-pentair-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-122",
+      "date": "2026-12-16",
+      "title": "Pentair Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 122,
+      "slug": "review-dolphin-maytronics-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-123",
+      "date": "2026-12-16",
+      "title": "Dolphin Maytronics Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
