@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-16",
-  "next_index": 123,
+  "last_run_date": "2026-12-17",
+  "next_index": 126,
   "published_articles": [
     {
       "index": 0,
@@ -739,6 +739,24 @@
       "slug": "review-dolphin-maytronics-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-123",
       "date": "2026-12-16",
       "title": "Dolphin Maytronics Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 123,
+      "slug": "review-black-decker-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-124",
+      "date": "2026-12-17",
+      "title": "BLACK+DECKER Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 124,
+      "slug": "review-aiper-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-125",
+      "date": "2026-12-17",
+      "title": "AIPER Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 125,
+      "slug": "review-circupool-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-126",
+      "date": "2026-12-17",
+      "title": "CircuPool Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
