@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-20",
-  "next_index": 135,
+  "last_run_date": "2026-12-21",
+  "next_index": 138,
   "published_articles": [
     {
       "index": 0,
@@ -811,6 +811,24 @@
       "slug": "review-aquabot-cordless-track-drive-robotic-pool-vacuum-20000-gallon-inground-135",
       "date": "2026-12-20",
       "title": "Aquabot Cordless Track-Drive Robotic Pool Vacuum Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 135,
+      "slug": "review-hayward-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-136",
+      "date": "2026-12-21",
+      "title": "Hayward Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 136,
+      "slug": "review-pentair-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-137",
+      "date": "2026-12-21",
+      "title": "Pentair Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 137,
+      "slug": "review-dolphin-maytronics-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-138",
+      "date": "2026-12-21",
+      "title": "Dolphin Maytronics Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
