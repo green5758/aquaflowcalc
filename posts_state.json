@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-24",
-  "next_index": 147,
+  "last_run_date": "2026-12-25",
+  "next_index": 150,
   "published_articles": [
     {
       "index": 0,
@@ -883,6 +883,24 @@
       "slug": "review-sta-rite-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-147",
       "date": "2026-12-24",
       "title": "Sta-Rite Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 147,
+      "slug": "review-waterway-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-148",
+      "date": "2026-12-25",
+      "title": "Waterway Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 148,
+      "slug": "review-blue-torrent-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-149",
+      "date": "2026-12-25",
+      "title": "Blue Torrent Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 149,
+      "slug": "review-aquabot-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-150",
+      "date": "2026-12-25",
+      "title": "Aquabot Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
