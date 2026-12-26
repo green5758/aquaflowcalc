@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-25",
-  "next_index": 150,
+  "last_run_date": "2026-12-26",
+  "next_index": 153,
   "published_articles": [
     {
       "index": 0,
@@ -901,6 +901,24 @@
       "slug": "review-aquabot-solar-powered-autonomous-surface-pool-skimmer-20000-gallon-inground-150",
       "date": "2026-12-25",
       "title": "Aquabot Solar-Powered Autonomous Surface Pool Skimmer Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 150,
+      "slug": "review-hayward-110000-btu-titanium-inverter-pool-heat-pump-20000-gallon-inground-151",
+      "date": "2026-12-26",
+      "title": "Hayward 110,000 BTU Titanium Inverter Pool Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 151,
+      "slug": "review-pentair-110000-btu-titanium-inverter-pool-heat-pump-20000-gallon-inground-152",
+      "date": "2026-12-26",
+      "title": "Pentair 110,000 BTU Titanium Inverter Pool Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 152,
+      "slug": "review-dolphin-maytronics-110000-btu-titanium-inverter-pool-heat-pump-20000-gallon-inground-153",
+      "date": "2026-12-26",
+      "title": "Dolphin Maytronics 110,000 BTU Titanium Inverter Pool Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
