@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-31",
-  "next_index": 168,
+  "last_run_date": "2027-01-01",
+  "next_index": 171,
   "published_articles": [
     {
       "index": 0,
@@ -1009,6 +1009,24 @@
       "slug": "review-dolphin-maytronics-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-168",
       "date": "2026-12-31",
       "title": "Dolphin Maytronics 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 168,
+      "slug": "review-black-decker-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-169",
+      "date": "2027-01-01",
+      "title": "BLACK+DECKER 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 169,
+      "slug": "review-aiper-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-170",
+      "date": "2027-01-01",
+      "title": "AIPER 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 170,
+      "slug": "review-circupool-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-171",
+      "date": "2027-01-01",
+      "title": "CircuPool 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
