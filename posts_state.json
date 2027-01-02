@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2027-01-01",
-  "next_index": 171,
+  "last_run_date": "2027-01-02",
+  "next_index": 174,
   "published_articles": [
     {
       "index": 0,
@@ -1027,6 +1027,24 @@
       "slug": "review-circupool-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-171",
       "date": "2027-01-01",
       "title": "CircuPool 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 171,
+      "slug": "review-intex-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-172",
+      "date": "2027-01-02",
+      "title": "Intex 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 172,
+      "slug": "review-jandy-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-173",
+      "date": "2027-01-02",
+      "title": "Jandy 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
+    },
+    {
+      "index": 173,
+      "slug": "review-polaris-140000-btu-heavy-duty-pool-spa-heat-pump-20000-gallon-inground-174",
+      "date": "2027-01-02",
+      "title": "Polaris 140,000 BTU Heavy-Duty Pool & Spa Heat Pump Review: Tested for 20,000-Gallon Inground Family Swimming Pool"
     }
   ]
 }
